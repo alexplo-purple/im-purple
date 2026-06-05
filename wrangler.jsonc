@@ -1,7 +1,10 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "argled",
+  "name": "gargled",
   "compatibility_date": "2026-05-30",
+  "type": "javascript",
+  "main": "main/index.js",
+  "workers_dev": true,
   "observability": {
     "enabled": true
   },
